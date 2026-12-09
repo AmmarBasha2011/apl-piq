@@ -1,20 +1,20 @@
 {
-  "name": "piq",
-  "package": "piq",
-  "version": "1.0.0",
-  "title": "مكتبة piq — مكتبة piq للغة APL للغة APL",
-  "description": "مكتبة piq للغة APL. كلمات عربية للغة APL تلف حزمة piq.",
-  "entry": "piq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "piq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "piq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-piq"
+ "name": "piq",
+ "package": "piq",
+ "version": "1.0.0",
+ "title": "مكتبة piq للغة APL",
+ "description": "مكتبة piq للغة APL. كلمات عربية للغة APL تلف حزمة piq.",
+ "entry": "piq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "piq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "piq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-piq"
 }
