@@ -3,7 +3,7 @@
  "package": "piq",
  "version": "1.0.0",
  "title": "مكتبة piq للغة APL",
- "description": "مكتبة piq للغة APL. كلمات عربية للغة APL تلف حزمة piq.",
+ "description": "مقاييس جودة الصور بأسماء عربية: التشابه الإدراكي واستخراج السمات.",
  "entry": "piq_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
